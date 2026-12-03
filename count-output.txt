@@ -1,0 +1,5 @@
+t=8  b2_limit=81  surviving_profiles=0
+t=9  b2_limit=31  surviving_profiles=0
+t=10  b2_limit=22  surviving_profiles=0
+t=11  b2_limit=3  surviving_profiles=0
+t=12  b2_limit=3  surviving_profiles=0
